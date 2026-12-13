@@ -1,0 +1,8 @@
+.env
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+dataset/
+traces/
+output.csv

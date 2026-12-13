@@ -1,0 +1,12 @@
+{
+  "note": "Paid-tier Standard list prices in USD per 1M tokens, read from the Gemini API pricing page (https://aistudio.google.com/docs/pricing) on 12 Dec 2026. Output price includes thinking tokens. gemini-3.5-flash is not listed on that page, so it is estimated at the gemini-3-flash-preview rate. Gemma 4 is listed as free of charge with no paid tier, so it is costed at 0. The run itself used the free tier.",
+  "models": {
+    "gemini-3.1-flash-lite": {"input_per_mtok": 0.25, "output_per_mtok": 1.50},
+    "gemini-3.5-flash-lite": {"input_per_mtok": 0.30, "output_per_mtok": 2.50},
+    "gemini-3-flash-preview": {"input_per_mtok": 0.50, "output_per_mtok": 3.00},
+    "gemini-3.5-flash": {"input_per_mtok": 0.50, "output_per_mtok": 3.00},
+    "gemma-4-31b-it": {"input_per_mtok": 0.0, "output_per_mtok": 0.0},
+    "gemma-4-26b-a4b-it": {"input_per_mtok": 0.0, "output_per_mtok": 0.0},
+    "default": {"input_per_mtok": 0.50, "output_per_mtok": 3.00}
+  }
+}
